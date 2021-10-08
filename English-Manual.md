@@ -50,7 +50,7 @@ It is recommended to set the default style of the table from "**Global Settings*
 
 This will save you the trouble of setting the same style every time you insert a block.
 
-**The default table style and cell style are applied to all Flexible Table Blocks. **.
+**The default table style and cell style are applied to all Flexible Table Blocks.**
 
 Select the block and change settings from the right sidebar if you want to override the settings of a block individually.
 
@@ -60,7 +60,7 @@ Select the block and change settings from the right sidebar if you want to overr
 
 Set a breakpoint when scrolling horizontally or stack on mobile in the table.
 
-**The breakpoint setting is applied to all Flexible Table Blocks. **.
+**The breakpoint setting is applied to all Flexible Table Blocks.**
 
 ## Options
 
