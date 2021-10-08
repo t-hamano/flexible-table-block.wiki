@@ -1,36 +1,36 @@
-「Flexible Table Block」は、自由な構成でテーブルを作成できる、WordPressのブロックエディタ用カスタムブロックプラグインです。
+"Flexible Table Block" is a custom block plugin for the WordPress block editor that allows you to create tables in any configuration.
 
-# 主な特徴
+# Features
 
-## セルの結合・分割
+## Merge and split cells
 
-![セルの結合・分割](https://github.com/t-hamano/flexible-table-block/wiki/images/feature_01.jpg)
+![Merge and split cells](https://github.com/t-hamano/flexible-table-block/wiki/images/feature_01.jpg)
 
-標準のテーブルブロックでは行えない、セルの結合や分割を行う事が出来ます。
+You can merge or split cells from multiple selected cells.
 
-## 柔軟なスタイル設定
+## Flexible styling
 
-![柔軟なスタイル設定](https://github.com/t-hamano/flexible-table-block/wiki/images/feature_02.jpg)
+![Flexible styling](https://github.com/t-hamano/flexible-table-block/wiki/images/feature_02.jpg)
 
-テーブル（ `<table>` ）、セル（ `<th>` / `<td>` ）、キャプション（ `<figcaption>` ）それぞれのタグに対して、様々なスタイルを個別に設定する事が出来ます。
+You can set various styles for each tag of table ( `<table>` ), cell ( `<th>` / `<td>` ), and caption ( `<figcaption>` ) indivisually.
 
-## 高度なUI
+## Advanced UI
 
-![柔軟なスタイル設定](https://github.com/t-hamano/flexible-table-block/wiki/images/feature_03.jpg)
+![Advanced UI](https://github.com/t-hamano/flexible-table-block/wiki/images/feature_03.jpg)
 
-セクション内のセル一括選択、行・列の選択、行・列の追加・削除などを、ボタン操作により簡単に行う事が出来ます。
+You can easily select a batch of cells in a section, or select, add, or delete rows and columns with the buttons.
 
-## レスポンシブ対応
+## Responsive support
 
-![柔軟なスタイル設定](https://github.com/t-hamano/flexible-table-block/wiki/images/feature_04.jpg)
+![Responsive support](https://github.com/t-hamano/flexible-table-block/wiki/images/feature_04.jpg)
 
-PC・モバイルそれぞれで、テーブルの横スクロールを設定したり、モバイルでセルを縦に並べたりすることが出来ます。
-PC・モバイルの切り替え基準となるブレークポイントは、自由に変更する事が出来ます。
+You can set the table to scroll horizontally on both Desktop and mobile, and arrange cells vertically on mobile.
+The breakpoints for switching between Desktop and mobile can be changed freely.
 
-# セルの選択
+# Selecting cells
 
-`Ctrl` キーを押下しながらセルをクリックする事で、複数のセルを選択する事が出来ます。
-また、`Shift` キーを押下しながらセルをクリックする事で、選択した二つのセルが含まれるような、四角形の範囲でセルが選択されます。
+Holding down the `Ctrl` key and click a cell to select multiple cells.
+Holding down the `Shift` key and click a cell to select a rectangular range that includes the two selected cells.
 
 # グローバル設定
 
