@@ -43,21 +43,21 @@ Holding down the `Shift` key and click a cell to select a rectangular range that
 
 ![Default Table Style, Cell Style](https://github.com/t-hamano/flexible-table-block/wiki/images/global_setting_02.jpg)
 
-プラグインをインストール・有効化した後に、「**グローバル設定**」よりテーブルのデフォルトスタイルを設定する事をお勧めします。
+It is recommended to set the default style of the table from "**Global Settings**" after installing and activating this plugin.
 
-これにより、ブロックを挿入する度に同じスタイルを毎回設定する手間を省く事が出来ます。
+This will save you the trouble of setting the same style every time you insert a block.
 
-**デフォルトのテーブルスタイル・セルスタイルは、全てのFlexible Table Blockに適用されます。**
+**The default table style and cell style are applied to all Flexible Table Blocks. **.
 
-個別にブロックの設定を上書きしたい場合は、ブロックを選択し、右サイドバーより設定を行って下さい。
+Select the block and change settings from the right sidebar if you want to override the settings of a block individually.
 
 ## Responsive breakpoint
 
 ![Responsive breakpoint](https://github.com/t-hamano/flexible-table-block/wiki/images/global_setting_03.jpg)
 
-テーブルの横スクロール、またはモバイルでセルを縦に並べる時に、基準となるブレークポイントを設定します。
+Set a breakpoint when scrolling horizontally or stack on mobile in the table.
 
-**ブレークポイントの設定は、全てのFlexible Table Blockに適用されます。**
+**The breakpoint setting is applied to all Flexible Table Blocks. **.
 
 ## Options
 
