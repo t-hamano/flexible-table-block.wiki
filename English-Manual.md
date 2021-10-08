@@ -62,8 +62,8 @@ Holding down the `Shift` key and click a cell to select a rectangular range that
 
 * **Show section labels in the editor**
 
-ブロックエディター上で、テーブルのセクション（ `<thead>` / `<tbody>` / `<tbody>` ）の右上にラベルを表示します。
-このラベルをクリックすると、そのセクション内の全てのセルが選択されます。
+Show labels in the upper right corner of a section of the table ( `<thead>` / `<tbody>` / `<tbody>` ) in the block editor.
+all cells in section are selected by clicking on this label.
 
 * **Show insert row/column and select row/column buttons in the editor**
 
