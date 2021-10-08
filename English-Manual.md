@@ -67,20 +67,20 @@ Holding down the `Shift` key and click a cell to select a rectangular range that
 
 * **Show insert row/column and select row/column buttons in the editor**
 
-ブロックエディター上で、テーブルに行列の挿入・選択・削除ボタンを表示します。
-このボタンを使用して、行・列の選択・追加・削除などを簡単に行う事が出来ます。
+Show the Insert, Select, and Delete Matrix buttons on the block editor.
+You can easily select, add, and delete rows and columns by using this button.
 
 * **Focus insert/select buttons, select row/column buttons, section label from being focused when moving with the crosshairs**
 
-キーボードの十字キーを使用してセルを移動した時に、行・列の選択・追加・削除ボタンにフォーカスを当てます。
-これは、キーボードで操作するユーザー向けの設定です。
+Focuses on the Select, Add, and Delete buttons for rows and columns when you move cells using the keyboard's crosshairs.
+This is a setting for users who operate with the keyboard.
 
 * **Show dot on th tag in the editor**
 
-ブロックエディター上で、テーブル内の `th` タグであるセルの右上にドットを表示します。
-これは、セルが `th`・`td` タグのどちらであるか、見た目で判断したい時に便利です。
+Show a dot in the upper right corner of cells that is `th` tag in the block editor.
+This is useful when you want to determine whether a cell is `th` or `td` tag by its appearance.
 
 * **Show global settings link to non-administrative users**
 
-管理者以外のユーザがブロックエディターでこのブロックを挿入した時に、サイドバーに「グローバル設定」ボタンを表示します。
-管理者以外にグローバル設定の変更を許可したくない場合は、この設定をオフにして下さい。
+"Global Settings" button will be displayed in the sidebar when a non-administrative user inserts this block in the block editor,
+Turn off this setting if you do not want to allow non-administrators to change the global settings.
