@@ -25,11 +25,13 @@ You can easily select a batch of cells in a section, or select, add, or delete r
 ![Responsive support](https://github.com/t-hamano/flexible-table-block/wiki/images/feature_04.jpg)
 
 You can set the table to scroll horizontally on both Desktop and mobile, and arrange cells vertically on mobile.
+
 The breakpoints for switching between Desktop and mobile can be changed freely.
 
 # Selecting Cells
 
 Holding down the `Ctrl` key and click a cell to select multiple cells.
+
 Holding down the `Shift` key and click a cell to select a rectangular range that includes the two selected cells.
 
 # Global Setting
@@ -42,6 +44,7 @@ Holding down the `Shift` key and click a cell to select a rectangular range that
 ![Default Table Style, Cell Style](https://github.com/t-hamano/flexible-table-block/wiki/images/global_setting_02.jpg)
 
 プラグインをインストール・有効化した後に、「**グローバル設定**」よりテーブルのデフォルトスタイルを設定する事をお勧めします。
+
 これにより、ブロックを挿入する度に同じスタイルを毎回設定する手間を省く事が出来ます。
 
 **デフォルトのテーブルスタイル・セルスタイルは、全てのFlexible Table Blockに適用されます。**
@@ -63,24 +66,29 @@ Holding down the `Shift` key and click a cell to select a rectangular range that
 * **Show section labels in the editor**
 
 Show labels in the upper right corner of a section of the table ( `<thead>` / `<tbody>` / `<tbody>` ) in the block editor.
+
 All cells in section are selected by clicking on this label.
 
 * **Show insert row/column and select row/column buttons in the editor**
 
 Show the Insert, Select, and Delete Matrix buttons on the block editor.
+
 You can easily select, add, and delete rows and columns by using this button.
 
 * **Focus insert/select buttons, select row/column buttons, section label from being focused when moving with the crosshairs**
 
 Focuses on the Select, Add, and Delete buttons for rows and columns when you move cells using the keyboard's crosshairs.
+
 This is a setting for users who operate with the keyboard.
 
 * **Show dot on th tag in the editor**
 
 Show a dot in the upper right corner of cells that is `th` tag in the block editor.
+
 This is useful when you want to determine whether a cell is `th` or `td` tag by its appearance.
 
 * **Show global settings link to non-administrative users**
 
-"Global Settings" button will be displayed in the sidebar when a non-administrative user inserts this block in the block editor,
+"Global Settings" button will be displayed in the sidebar when a non-administrative user inserts this block in the block editor.
+
 Turn off this setting if you do not want to allow non-administrators to change the global settings.
