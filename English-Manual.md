@@ -31,11 +31,15 @@ You can set the table to scroll horizontally on both Desktop and mobile, and arr
 
 The breakpoints for switching between Desktop and mobile can be changed freely.
 
+***
+
 # Selecting Cells
 
 Holding down the `Ctrl` key and click a cell to select multiple cells.
 
 Holding down the `Shift` key and click a cell to select a rectangular range that includes the two selected cells.
+
+***
 
 # Global Setting
 
