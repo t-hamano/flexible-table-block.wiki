@@ -94,6 +94,12 @@ Show a dot in the upper right corner of cells that is `th` tag in the block edit
 
 This is useful when you want to determine whether a cell is `th` or `td` tag by its appearance.
 
+* **Keep the contents of all cells when merging cells**
+
+Keeps the contents of all cells and leaves them in the merged cell when merging cells
+
+Turn it on according to your usage situation.
+
 * **Show global settings link to non-administrative users**
 
 "Global Settings" button will be displayed in the sidebar when a non-administrative user inserts this block in the block editor.
