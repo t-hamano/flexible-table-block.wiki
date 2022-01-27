@@ -94,6 +94,12 @@ Show a dot in the upper right corner of cells that is `th` tag in the block edit
 
 This is useful when you want to determine whether a cell is `th` or `td` tag by its appearance.
 
+* **Use the TAB key to move cells**
+
+Pressing the `Tab` key will give focus to the next cell.
+
+The previous cell will be focused if you hold down the `Shift` key while pressing the `Tab` key.
+
 * **Keep the contents of all cells when merging cells**
 
 Keeps the contents of all cells and leaves them in the merged cell when merging cells
